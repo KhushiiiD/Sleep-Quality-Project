@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep Monitor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sleep Quality Dashboard</h1>
+        <div id="status-indicator" class="disconnected"></div>
+    </header>
+    <main class="dashboard-grid">
+        <div class="chart-container wide">
+            <h2>Real-time ECG</h2>
+            <canvas id="ecgChart"></canvas>
+        </div>
+        <div class="chart-container wide">
+            <h2>Real-time EMG</h2>
+            <canvas id="emgChart"></canvas>
+        </div>
+        <div class="metric-container">
+            <h2>Temperature</h2>
+            <p id="tempValue">-- °C</p>
+        </div>
+        <div class="metric-container">
+            <h2>Blood Oxygen (SpO2)</h2>
+            <p id="spo2Value">-- %</p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
