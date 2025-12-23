@@ -15,7 +15,7 @@ This project was developed collaboratively by:
 ```mermaid
 graph TD
     %% Define Core System Components
-    MCU[Microcontroller<br/>(ESP32)]
+    MCU["Microcontroller (ESP32)"]
     PM[Power Management IC]
     B[Li-Po Battery]
 
@@ -25,16 +25,16 @@ graph TD
     OLED[OLED Display]
 
     %% Grouping in Subgraphs
-    subgraph Power Supply
+    subgraph "Power Supply"
         B --> PM
     end
 
-    subgraph Module 1: Cardio-Respiratory
+    subgraph "Module 1: Cardio-Respiratory"
         ECG[ECG Sensor]
         SPO2[SpO2 Sensor]
     end
 
-    subgraph Module 2: Physio-Mechanical
+    subgraph "Module 2: Physio-Mechanical"
         EMG[EMG Sensor]
         TEMP[Temperature Sensor]
         MPU[MPU-6050 Sensor]
@@ -61,3 +61,4 @@ graph TD
     PM --> EMG
     PM --> TEMP
     PM --> MPU
+```
